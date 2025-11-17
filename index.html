@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>نادي الدفاع الرياضي</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- TOPBAR علوي صغير: أيقونات تواصل + تاريخ + طقس (مكان لوضع ويدجت) -->
+  <div class="topbar">
+    <div class="top-left">
+      <a href="#" aria-label="tiktok" class="social">T</a>
+      <a href="#" aria-label="email" class="social">@</a>
+      <a href="#" aria-label="linkedin" class="social">in</a>
+      <a href="#" aria-label="instagram" class="social">ig</a>
+      <a href="#" aria-label="facebook" class="social">f</a>
+    </div>
+    <div class="top-right">
+      <span id="city">Khartoum</span>
+      <span id="temp">24.7°C</span>
+      <span id="today"></span>
+    </div>
+  </div>
+
+  <!-- HEADER رئيسي: شعار + قائمة منسدلة -->
+  <header id="header">
+    <div class="brand">
+      <img src="images/r.jpg" alt="شعار النادي" class="logo"> <!-- ضع logo.png في images/ -->
+      <div class="brand-text">
+        <div class="club-ar">نادي الدفاع الرياضي</div>
+        <div class="club-en">ALDIFAA S.C</div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a class="nav-link active" href="#home">الرئيسية</a></li>
+
+        <li class="has-sub">
+          <a class="nav-link" href="#board">مجلس الإدارة ▾</a>
+          <ul class="submenu">
+            <li><a href="#board">أعضاء المجلس</a></li>
+            <li><a href="#history">التاريخ</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub">
+          <a class="nav-link" href="#club">النادي ▾</a>
+          <ul class="submenu">
+            <li><a href="#about">عن النادي</a></li>
+            <li><a href="#facilities">المرافق</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub">
+          <a class="nav-link" href="#football">كرة القدم ▾</a>
+          <ul class="submenu">
+            <li><a href="#team">الفريق الأول</a></li>
+            <li><a href="#academy">الأكاديمية</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav-link" href="#matches">مباريات الفريق</a></li>
+        <li><a class="nav-link" href="#activities">النشاطات</a></li>
+        <li><a class="nav-link" href="#achievements">الإنجازات</a></li>
+        <li><a class="nav-link" href="#contact">الاتصال بنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BANNER / HERO بانر كبير (مثل الصورة) -->
+  <section id="home" class="hero">
+    <div class="hero-left">
+ <h1>نادي الدفاع الرياضي</h1>
+      <p class="subtitle">رمز العزيمة — تاريخ من الانتصارات</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn primary">تواصل معنا</a>
+        <a href="#matches" class="btn outline">الآن | جدول المباريات</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <!-- صورة بانر كبيرة للاعبين -->
+      <img src="images/gg.jpg" alt="فريق الدفاع" class="players-banner"> <!-- ضع players-banner.png -->
+    </div>
+  </section>
+
+  <!-- شريط تنقل فرعي (مثال: خطوط تقسيم) -->
+  <div class="secondary-nav">
+    <ul>
+      <li><a href="#achievements">البطولات الخارجية</a></li>
+      <li><a href="#team">الفريق</a></li>
+      <li><a href="#news">الأخبار</a></li>
+      <li><a href="#store">المتجر</a></li>
+      <li><a href="#membership">عضوية النادي</a></li>
+    </ul>
+  </div>
+
+  <!-- ABOUT عن النادي -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>عن النادي</h2>
+      <p>تأسس نادي الدفاع ليكون منابرًا للشباب والرياضة، ومصدر فخر للمجتمع. نسعى لتطوير اللاعبين وصقل المواهب عبر أكاديمية متخصصة وبرنامج تدريبي متكامل.</p>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS الانجازات -->
+  <section id="achievements" class="section alt">
+    <div class="container">
+      <h2>الإنجازات</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🏆 الدوري المحلي</h3>
+          <p>حصد النادي لقب الدوري 5 مرات في العقود الماضية.</p>
+        </div>
+        <div class="card">
+          <h3>🥇 كأس الإتحاد</h3>
+          <p>حققنا كأس الاتحاد في 3 مواسم</p>
+        </div>
+        <div class="card">
+          <h3>🌍 مشاركات قارية</h3>
+          <p>مشاركات مشرفة في البطولات الإفريقية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS الأخبار مع Carousel بسيط -->
+  <section id="news" class="section">
+    <div class="container">
+      <h2>آخر الأخبار</h2>
+      <div class="news-carousel">
+        <button class="cbtn prev">‹</button>
+        <div class="track">
+          <!-- بطاقات أخبار -->
+          <article class="news-item">
+            <img src="images/gg.jpg" alt="">
+            <h3>فوز مثير في الجولة الأخيرة</h3>
+            <p>فاز الفريق بنتيجة 2-1 في مباراة درامية أمام المنافس المحلي.</p>
+            <a href="#" class="read">اقرأ المزيد</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/ff.jpg" alt="">
+            <h3>انطلاق تدريبات الأكاديمية</h3>
+            <p>بدأت أكاديمية الشباب برنامجها الصيفي لتدريب المواهب الناشئة.</p>
+            <a href="#" class="read">اقرأ المزيد</a>
+          </article>
+
+          <article class="news-item">
+            <img src="images/lo.jpg" alt="">
+            <h3>تجديد الثقة في الجهاز الفني</h3>
+            <p>مجلس الإدارة يجدد عقد الجهاز الفني للاستمرار في المشروع الرياضي.</p>
+            <a href="#" class="read">اقرأ المزيد</a>
+          </article>
+        </div>
+        <button class="cbtn next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM الفريق -->
+  <section id="team" class="section alt">
+    <div class="container">
+      <h2>الفريق الأول</h2>
+      <div class="team-grid">
+        <div class="player">
+          <img src="images/v.jpg" alt="أحمد المصطفى">
+          <h4>أحمد المصطفى</h4>
+          <p>مهاجم</p>
+        </div>
+        <div class="player">
+          <img src="images/mli.jpg" alt="بدر الدين جلاق">
+          <h4>بدر الدين جلاق</h4>
+          <p>قلب دفاع</p>
+        </div>
+        <div class="player">
+          <img src="images/pd.jpg" alt="محمد علي">
+          <h4>محمد علي</h4>
+          <p>وسط ميدان</p>
+        </div>
+        <div class="player">
+          <img src="images/crto.jpg" alt="علي حسن">
+          <h4>علي حسن</h4>
+          <p>حارس مرمى</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATCHES المباريات -->
+  <section id="matches" class="section">
+    <div class="container">
+      <h2>مباريات الفريق</h2>
+      <table class="matches-table">
+        <thead><tr><th>المباراة</th><th>التاريخ</th><th>الملعب</th></tr></thead>
+        <tbody>
+          <tr><td>الدفاع vs الهلال</td><td>20 نوفمبر 2025</td><td>استاد الدفاع</td></tr>
+          <tr><td>الدفاع vs المريخ</td><td>27 نوفمبر 2025</td><td>استاد الدفاع</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES النشاطات -->
+  <section id="activities" class="section alt">
+    <div class="container">
+      <h2>النشاطات</h2>
+      <p>برامج مجتمعية، مدارس كرة قدم للأطفال، وحملات صحية ورياضية في الأحياء.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY المعرض -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2>المعرض</h2>
+      <div class="gallery-grid">
+        <img src="images/gg.jpg" alt="">
+        <img src="images/uu.jpg" alt="">
+        <img src="images/crto.jpg" alt="">
+        <img src="images/u.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT تواصل مع الإدارة -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>اتصل بالإدارة</h2>
+      <p>للحصول على قائمة اللاعبين الرسمية أو أخبار موثوقة، أرسل طلبك عبر النموذج التالي:</p>
+      <form id="clubContactForm" class="contact-form">
+        <input type="text" name="name" placeholder="الاسم الكامل" required>
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+        <input type="text" name="subject" placeholder="الموضوع" required>
+        <textarea name="message" placeholder="نص الرسالة..." required></textarea>
+        <button type="submit" class="btn primary">إرسال الطلب</button>
+      </form>
+      <p id="responseMessage" class="response"></p>
+
+      <!-- خيار سريع: زر واتساب -->
+      <div class="quick-contact">
+        <a href="https://wa.me/249XXXXXXXXX" target="_blank" class="whatsapp">تواصل عبر واتساب الإدارة</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 نادي الدفاع الرياضي</div>
+      <div class="footer-links">
+        <a href="#">الشروط</a> · <a href="#">الخصوصية</a> · <a href="#">وسائل التواصل</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
